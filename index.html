@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خدماتك — صفحة هبوط سريعة</title>
+<link rel="stylesheet" href="css/style.css">
+<meta name="description" content="منصة خدمات مصغّرة مع تواصل واتساب ونموذج بريد.">
+</head>
+<body>
+<div class="container">
+  <div class="nav">
+    <div class="brand">خدماتك <span class="badge">تجريبي</span></div>
+    <div style="display:flex;gap:10px">
+      <a class="btn" href="admin.html">لوحة مبسّطة</a>
+      <a class="btn" href="https://wa.me/962790000000" target="_blank">تواصل واتساب</a>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="card">
+      <h1>حل سريع لاستقبال طلباتك</h1>
+      <p>صفحة هبوط خفيفة مع نموذج تواصل وروابط مباشرة. عدّل النصوص خلال دقائق وانشر على GitHub Pages.</p>
+      <ul>
+        <li>خيارات تواصل مباشرة</li>
+        <li>نموذج بريد يعمل عبر Formspree</li>
+        <li>لوحة مبسّطة محمية بكلمة مرور (عميل فقط)</li>
+      </ul>
+      <div style="display:flex;gap:10px;margin-top:14px">
+        <a class="btn" href="#contact">أرسل رسالة</a>
+        <a class="btn" href="tools/password.html" target="_blank">مولّد كلمة سر (هاش)</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>عناوين مختصرة</h3>
+      <p>ضع هنا خدماتك الأكثر طلبًا وروابطها.</p>
+      <div class="grid">
+        <a class="card" href="https://wa.me/962790000000" target="_blank"><b>طلب خدمة عاجل</b><br><small>رد خلال 30 دقيقة</small></a>
+        <a class="card" href="mailto:you@example.com"><b>البريد</b><br><small>you@example.com</small></a>
+        <a class="card" href="admin.html"><b>لوحة مبسّطة</b><br><small>كلمة المرور مطلوبة</small></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="card">
+    <h2>نموذج التواصل</h2>
+    <form action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT" method="POST">
+      <div class="row">
+        <div>
+          <label>الاسم</label>
+          <input type="text" name="name" required>
+        </div>
+        <div>
+          <label>البريد</label>
+          <input type="email" name="email" required>
+        </div>
+      </div>
+      <div>
+        <label>الرسالة</label>
+        <textarea name="message" rows="5" required></textarea>
+      </div>
+      <button class="btn" type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <div class="footer">© 2025 خدماتك</div>
+</div>
+</body>
+</html>

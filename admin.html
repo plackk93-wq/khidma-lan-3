@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة مبسّطة</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/admin.js"></script>
+</head>
+<body>
+<div class="container">
+  <div class="nav"><div class="brand">لوحة مبسّطة</div><a class="btn" href="./">الصفحة الرئيسية</a></div>
+  <div id="gate" class="card" style="max-width:520px;margin:0 auto">
+    <h2>تسجيل الدخول</h2>
+    <form id="login-form">
+      <label>كلمة المرور</label>
+      <input id="password" type="password" placeholder="••••••••" required>
+      <p id="login-tip"><small>الكلمة الافتراضية: <b>khidma123</b> — غيّرها لاحقًا.</small></p>
+      <button class="btn" type="submit">دخول</button>
+    </form>
+  </div>
+  <div id="panel" class="card" style="display:none;margin-top:16px">
+    <h3>أهلاً بك 👋</h3>
+    <p>هذا مثال للوحة خفيفة (بدون خادم). ضع هنا روابط داخلية أو ملاحظات.</p>
+    <div class="grid">
+      <a class="card" href="https://wa.me/962790000000" target="_blank"><b>قائمة الطلبات</b><br><small>واتساب</small></a>
+      <a class="card" href="mailto:you@example.com"><b>بريد الوارد</b><br><small>you@example.com</small></a>
+      <a class="card" href="tools/password.html" target="_blank"><b>تغيير كلمة المرور</b><br><small>توليد هاش جديد</small></a>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  if(location.hash==="#ok" || localStorage.getItem('admin_ok')==="1"){
+    document.getElementById('gate').style.display='none';
+    document.getElementById('panel').style.display='block';
+  }
+})();
+</script>
+</body>
+</html>
